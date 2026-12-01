@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<angebote>
+  <angebot id="at" name="Lieferant AT" waehrung="EUR">
+    <ware>180.00</ware>
+    <versand>12.00</versand>
+  </angebot>
+  <angebot id="pl" name="Lieferant PL" waehrung="PLN">
+    <ware>760.00</ware>
+    <versand>90.00</versand>
+  </angebot>
+  <angebot id="cz" name="Lieferant CZ" waehrung="CZK">
+    <ware>3900.00</ware>
+    <versand>250.00</versand>
+  </angebot>
+</angebote>

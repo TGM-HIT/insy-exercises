@@ -1,0 +1,10 @@
+<!-- Wurzelelement: genau eine Quelle, danach ein oder mehrere Kurse, am Ende optional ein Hinweis -->
+<!ELEMENT wechselkurse (quelle, kurs+, hinweis?)>
+<!ATTLIST wechselkurse
+  basis (PLN) #REQUIRED
+  datum CDATA #REQUIRED>
+<!ELEMENT quelle (#PCDATA)>
+<!ELEMENT kurs (#PCDATA)>
+<!ATTLIST kurs
+  waehrung (EUR|CZK|PLN) #REQUIRED>
+<!ELEMENT hinweis (#PCDATA)>
