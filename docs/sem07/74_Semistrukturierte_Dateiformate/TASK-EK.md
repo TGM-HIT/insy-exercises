@@ -67,8 +67,6 @@ angezeigt werden.</p>
 
 ## Detaillierte Aufgabenbeschreibung
 
-### Grundanforderungen
-
 **Ein Datenfluss, mehrere Werkzeuge:**
 `quellen/nbp-antwort.xml` → XPath (Abfragen) → XSLT (Austauschformat) → DTD-Prüfung →
 DOM (Vergleich) → `ausgabe/vergleich.xml`. Die Originalantwort bleibt unverändert.
@@ -176,8 +174,6 @@ python -X utf8 pruefen.py xml ausgabe/vergleich.xml
 Die DTD-Prüfung entfällt für `vergleich.xml`, weil es eine andere Struktur als das
 Austauschformat hat. Die Wohlgeformtheit wird aber geprüft.
 
-### Erweiterte Anforderungen
-
 #### 5. Fehlerkette nachweisen
 
 Lege absichtlich einen Fehler in ein Stylesheet, indem du etwa das Element `quelle`
@@ -222,29 +218,23 @@ Gruppengröße: 1 Person. Zeitrahmen: 4 UE à 50 Minuten einschließlich Dokumen
 Die Bewertung erfolgt gemeinsam im EK-Bereich. Die beiden Stufen bauen aufeinander auf.
 Vorlagen und Hilfen dürfen verwendet werden.
 
-### Grundanforderungen **überwiegend erfüllt**
+### **überwiegend erfüllt**
 
-* Teil A: Die sieben XPath-Ausdrücke liefern die erwarteten Werte.
-* Teil B: Das Stylesheet erzeugt ein Dokument, das die DTD aus der GK-Aufgabe besteht.
-* Teil C: Das DOM-Skript berechnet die Gesamtkosten und erzeugt `vergleich.xml` mit der richtigen Empfehlung.
+* Teil 1: Die sieben XPath-Ausdrücke liefern die erwarteten Werte.
+* Teil 2: Das Stylesheet erzeugt ein Dokument, das die DTD aus der GK-Aufgabe besteht.
+* Teil 3: Das DOM-Skript berechnet die Gesamtkosten und erzeugt `vergleich.xml` mit der richtigen Empfehlung.
 * Die Fragestellungen 1 bis 3 sind nachvollziehbar beantwortet.
 
-### Grundanforderungen **zur Gänze erfüllt**
+###  **zur Gänze erfüllt**
 
 * Die HTML-Übersicht ist sortiert und zeigt alle drei Währungen mit den richtigen Werten.
 * Die Ausgabe der Transformation wird mit `pruefen.py` auf Wohlgeformtheit und mit der DTD geprüft.
 * Die Fragestellungen 4 bis 6 sind fachlich richtig beantwortet.
 * Die Dokumentation beschreibt jeden Arbeitsschritt so, dass die Ergebnisse reproduziert werden können.
+* Die Fehlerkette ist mit einer Testdatei und der zugehörigen Prüfmeldung dokumentiert.
+* Der Gleichstand ist mit einer eigenen Testdatei geprüft und dokumentiert.
 
-### Erweiterte Anforderungen **überwiegend erfüllt**
-
-* Die Fehlerkette (Erweiterte Anforderung 5) ist mit einer Testdatei und der zugehörigen Prüfmeldung dokumentiert.
-
-### Erweiterte Anforderungen **zur Gänze erfüllt**
-
-* Der Gleichstand (Erweiterte Anforderung 6) ist mit einer eigenen Testdatei geprüft und dokumentiert.
-
-*:robot: Diese Aufgabe wurde Mithilfe von KI erstellt.*
+*🤖 Diese Aufgabe wurde Mithilfe von KI erstellt.*
 
 ## Quellen
 
