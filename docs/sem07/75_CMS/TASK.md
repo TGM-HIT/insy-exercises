@@ -12,6 +12,12 @@ Am Ende kannst du Inhalte, Darstellung und technische Administration unterscheid
 
 **Arbeitsumfang:** Konzeption, Einrichtung, Redaktion, Gestaltung und Abnahme. Als Planungsvorschlag sind 8–12 Unterrichtseinheiten einschließlich Tests sinnvoll; der tatsächliche Umfang hängt von deinen Docker- und WordPress-Vorkenntnissen ab.
 
+### Einführungsvideos
+
+- [Allgemeines über CMS](https://www.youtube.com/watch?v=ea_n0x15rDo)
+- [Headless CMS](https://www.youtube.com/watch?v=SrxdBBmpsPU)
+- [Bekannte CMS-Anbieter](https://www.youtube.com/watch?v=ObEifg2REog)
+
 ## Ziele
 Du kannst Inhalte, Darstellung und technische Administration eines CMS unterscheiden, eine WordPress-Website lokal betreiben, Benutzerrollen begründen und deren tatsächliche Rechte mit Testkonten nachweisen. Außerdem kannst du eine Website sichern und in einer zweiten Installation wiederherstellen.
 
